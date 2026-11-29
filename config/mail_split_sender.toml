@@ -1,0 +1,9 @@
+[mail]
+sender = "ronngx@qq.com"
+password = "seyebtvdwhflbcad"
+receiver = "shirongxing.js@ccb.com"
+smtp_server = "smtp.qq.com"
+smtp_port = 465
+
+[app]
+work_dir = "downloads"

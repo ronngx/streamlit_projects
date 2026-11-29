@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamlit-projects"
+version = "0.1.0"
+description = "Multi-project Python library with Streamlit UI"
+requires-python = ">=3.11"
+dependencies = [
+  "aiofiles>=25.1.0",
+  "biliass==2.4.0",
+  "colorama>=0.4.6; sys_platform == 'win32'",
+  "dict2xml>=1.7.8",
+  "httpx[http2,socks]>=0.28.1",
+  "pydantic>=2.12.5",
+  "returns>=0.26.0",
+  "segno>=1.6.6",
+  "streamlit>=1.62",
+  "requests>=2.31",
+  "typing-extensions>=4.15.0",
+]
+
+[project.scripts]
+video-splitter = "streamlit_projects.features.video_splitter.cli:main"
+audio-converter = "streamlit_projects.features.audio_converter.cli:main"
+mail-split-sender = "streamlit_projects.features.mail_split_sender.cli:main"
+douyin-downloader = "streamlit_projects.features.douyin_downloader.cli:main"
+bilibili-downloader = "streamlit_projects.features.bilibili_downloader.cli:main"
+yutto = "streamlit_projects.vendors.yutto.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

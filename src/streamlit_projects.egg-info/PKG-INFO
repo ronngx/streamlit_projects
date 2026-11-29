@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: streamlit-projects
+Version: 0.1.0
+Summary: Multi-project Python library with Streamlit UI
+Requires-Python: >=3.11
+Requires-Dist: aiofiles>=25.1.0
+Requires-Dist: biliass==2.4.0
+Requires-Dist: colorama>=0.4.6; sys_platform == "win32"
+Requires-Dist: dict2xml>=1.7.8
+Requires-Dist: httpx[http2,socks]>=0.28.1
+Requires-Dist: pydantic>=2.12.5
+Requires-Dist: returns>=0.26.0
+Requires-Dist: segno>=1.6.6
+Requires-Dist: streamlit>=1.33
+Requires-Dist: requests>=2.31
+Requires-Dist: typing-extensions>=4.15.0

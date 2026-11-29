@@ -1,0 +1,7 @@
+[console_scripts]
+audio-converter = streamlit_projects.features.audio_converter.cli:main
+bilibili-downloader = streamlit_projects.features.bilibili_downloader.cli:main
+douyin-downloader = streamlit_projects.features.douyin_downloader.cli:main
+mail-split-sender = streamlit_projects.features.mail_split_sender.cli:main
+video-splitter = streamlit_projects.features.video_splitter.cli:main
+yutto = streamlit_projects.vendors.yutto.__main__:main

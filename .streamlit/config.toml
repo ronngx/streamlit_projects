@@ -1,0 +1,8 @@
+[server]
+headless = true
+address = "0.0.0.0"
+port = 8501
+corsAllowedOrigins = ["http://100.85.41.6:18888"]
+
+[browser]
+gatherUsageStats = false
